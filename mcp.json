@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "centinel": {
+      "url": "https://os.centinel.finance/api/mcp"
+    }
+  }
+}

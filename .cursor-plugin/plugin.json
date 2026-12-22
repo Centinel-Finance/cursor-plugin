@@ -1,0 +1,12 @@
+{
+  "name": "centinel",
+  "displayName": "Centinel",
+  "version": "1.0.0",
+  "description": "Work with your accounting operations: supplier invoices, the ERP's books, coding rules, ledger audit findings and workflows.",
+  "author": { "name": "Centinel", "email": "support@centinel.finance" },
+  "homepage": "https://os.centinel.finance/docs/mcp",
+  "repository": "https://github.com/Centinel-Finance/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["accounting", "finance", "invoices", "erp", "audit", "mcp"]
+}
